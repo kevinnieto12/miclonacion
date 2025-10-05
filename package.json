@@ -1,0 +1,11 @@
+{
+  "name": "miclonacion",
+  "version": "1.0.0",
+  "description": "Proyecto clonacion",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo \"No hay script de build definido\" && exit 0"
+  },
+  "author": "kevinnieto12",
+  "license": "MIT"
+}
